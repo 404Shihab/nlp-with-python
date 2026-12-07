@@ -142,4 +142,10 @@ df2 = pd.read_csv("Text Preprocessing/labeled_data.csv")
 # print(df2)
 
 
+# print(df2['tweet'].apply(remove_punc2))
+# print(df2['tweet'].apply(remove_punc2))
 print(df2['tweet'].apply(remove_punc2))
+
+
+
+print("Something")
